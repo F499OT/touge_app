@@ -1,0 +1,103 @@
+@media (max-width: 992px) {
+
+.hero-grid {
+
+grid-template-columns:
+1fr;
+
+}
+
+.feature-grid {
+
+grid-template-columns:
+1fr;
+
+}
+
+.hero-title {
+
+font-size:
+64px;
+
+}
+
+}
+
+@media (max-width: 640px) {
+
+.main-nav {
+
+display:
+none;
+
+}
+
+.hero-title {
+
+font-size:
+44px;
+
+}
+
+}
+
+@media (max-width: 992px) {
+
+.track-list {
+
+grid-template-columns:
+1fr;
+
+}
+
+.leaderboard-panel {
+
+overflow-x:
+auto;
+
+}
+
+.leaderboard-header {
+
+min-width:
+900px;
+
+}
+
+.result-row {
+
+min-width:
+900px;
+
+}
+
+}
+
+@media (max-width: 640px) {
+
+.filters {
+
+flex-wrap:
+wrap;
+
+}
+
+}
+
+@media (max-width: 768px) {
+
+.users-grid {
+
+grid-template-columns:
+1fr;
+
+}
+
+.auth-box {
+
+width:
+90%;
+
+}
+
+}
