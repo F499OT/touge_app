@@ -1,11 +1,21 @@
 from rest_framework import viewsets
-from .models import Track, TimeRecord, CarClass
-from .serializers import TrackSerializer, TimeRecordSerializer, CarClassSerializer
+from .models import Track, TimeRecord, CarClass, Driver
+from .serializers import TrackSerializer, TimeRecordSerializer, CarClassSerializer, DriverSerializer
 
 
 class CarClassViewSet(viewsets.ModelViewSet):
     queryset = CarClass.objects.all()
     serializer_class = CarClassSerializer
+
+
+class DriverViewSet(viewsets.ModelViewSet):
+    queryset = Driver.objects.all()
+    serializer_class = DriverSerializer
+
+
+class TrackViewSet(viewsets.ModelViewSet):
+    queryset = Track.objects.all()
+    serializer_class = TrackSerializer
 
 
 class TimeRecordViewSet(viewsets.ModelViewSet):
@@ -20,6 +30,7 @@ class TimeRecordViewSet(viewsets.ModelViewSet):
         track_id = self.request.query_params.get('track_id')
         clean_only = self.request.query_params.get('clean')
         class_id = self.request.query_params.get('class_id')
+        modded = self.request.query_params.get('modded')
 
         # За замовчуванням показуємо лише верифіковані рекорди.
         # Можна передати ?unverified=true, якщо це запит з адмінки/панелі модератора.
@@ -33,5 +44,12 @@ class TimeRecordViewSet(viewsets.ModelViewSet):
             queryset = queryset.filter(is_lane_cutting=False)
         if class_id:
             queryset = queryset.filter(car__car_class_id=class_id)
+
+        # Фільтрація за типом авто (Сток / Тюнінг) через наслідування моделей
+        if modded and modded != 'all':
+            if modded == 'true':
+                queryset = queryset.filter(car__modifiedcar__isnull=False)
+            elif modded == 'false':
+                queryset = queryset.filter(car__modifiedcar__isnull=True)
 
         return queryset

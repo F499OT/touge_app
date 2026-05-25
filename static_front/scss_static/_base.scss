@@ -1,0 +1,74 @@
+html {
+
+scroll-behavior:
+smooth;
+
+}
+
+body {
+
+margin: 0;
+
+background:
+$background-main;
+
+color:
+$text-main;
+
+font-family:
+$font;
+
+}
+
+img {
+
+display:
+block;
+
+width:
+100%;
+
+}
+
+a {
+
+text-decoration:
+none;
+
+color:
+inherit;
+
+}
+
+main {
+
+overflow:
+hidden;
+
+}
+
+.page-container {
+
+@include container;
+
+}
+
+.section-title {
+
+font-size:
+56px;
+
+font-weight:
+800;
+
+margin:
+0 0 40px;
+
+}
+
+.text-muted {
+
+color:
+$text-muted;
+
+}

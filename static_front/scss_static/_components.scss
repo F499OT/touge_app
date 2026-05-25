@@ -1,0 +1,613 @@
+.hero {
+
+min-height:
+100vh;
+
+display:
+flex;
+
+align-items:
+center;
+
+}
+
+.hero-grid {
+
+@include container;
+
+display:
+grid;
+
+grid-template-columns:
+1fr 1fr;
+
+gap:
+60px;
+
+}
+
+.hero-title {
+
+font-size:
+96px;
+
+line-height:
+.9;
+
+}
+
+.hero-buttons {
+
+display:
+flex;
+
+gap:
+20px;
+
+}
+
+.button-primary {
+
+@include button;
+
+background:
+$accent-red;
+
+}
+
+.button-secondary {
+
+@include button;
+
+border:
+1px solid $border;
+
+}
+
+.feature-grid {
+
+display:
+grid;
+
+grid-template-columns:
+repeat(3,1fr);
+
+gap:
+30px;
+
+}
+
+.feature-card {
+
+@include panel;
+
+@include hover-lift;
+
+padding:
+40px;
+
+}
+
+.feature-number {
+
+font-size:
+72px;
+
+color:
+$accent-red;
+
+}
+
+/* tracks */
+
+.track-list {
+
+display: grid;
+
+grid-template-columns:
+repeat(3, 1fr);
+
+gap:
+32px;
+
+padding:
+80px 0;
+
+}
+
+.track-card {
+
+@include panel;
+
+@include hover-lift;
+
+overflow:
+hidden;
+
+}
+
+.track-preview {
+
+height:
+280px;
+
+object-fit:
+cover;
+
+}
+
+.track-body {
+
+padding:
+32px;
+
+}
+
+.track-name {
+
+margin:
+0;
+
+font-size:
+34px;
+
+font-weight:
+800;
+
+}
+
+.track-mode {
+
+display:
+inline-flex;
+
+gap:
+10px;
+
+margin:
+18px 0;
+
+}
+
+.track-tag {
+
+padding:
+8px 16px;
+
+border:
+1px solid $border;
+
+border-radius:
+999px;
+
+}
+
+.track-stats {
+
+display:
+grid;
+
+grid-template-columns:
+1fr 1fr;
+
+gap:
+18px;
+
+margin-top:
+28px;
+
+}
+
+.track-stat {
+
+padding:
+20px;
+
+background:
+rgba(255,255,255,.03);
+
+border-radius:
+$radius-medium;
+
+}
+
+/* leaderboard */
+
+.leaderboard {
+
+padding:
+80px 0;
+
+}
+
+.leaderboard-panel {
+
+@include panel;
+
+overflow:
+hidden;
+
+}
+
+.leaderboard-header {
+
+display:
+grid;
+
+grid-template-columns:
+90px 2fr 1fr 1fr 1fr;
+
+padding:
+28px;
+
+border-bottom:
+1px solid $border;
+
+font-weight:
+700;
+
+}
+
+.result-row {
+
+display:
+grid;
+
+grid-template-columns:
+90px 2fr 1fr 1fr 1fr;
+
+padding:
+26px;
+
+transition:
+$transition;
+
+}
+
+.result-row:hover {
+
+background:
+rgba(255,255,255,.03);
+
+}
+
+.result-first {
+
+background:
+linear-gradient(
+90deg,
+rgba(255,59,48,.12),
+transparent
+);
+
+}
+
+.position {
+
+font-size:
+34px;
+
+font-weight:
+800;
+
+color:
+$accent-red;
+
+}
+
+.driver {
+
+display:
+flex;
+
+align-items:
+center;
+
+gap:
+16px;
+
+}
+
+.driver-avatar {
+
+width:
+54px;
+
+height:
+54px;
+
+border-radius:
+50%;
+
+object-fit:
+cover;
+
+}
+
+.filters {
+
+display:
+flex;
+
+gap:
+16px;
+
+margin-bottom:
+32px;
+
+}
+
+.filter-button {
+
+@include button;
+
+border:
+1px solid $border;
+
+}
+
+.filter-button:hover {
+
+background:
+$accent-red;
+
+}
+
+/* LOGIN */
+
+.auth {
+
+min-height:
+100vh;
+
+display:
+flex;
+
+align-items:
+center;
+
+justify-content:
+center;
+
+}
+
+.auth-box {
+
+@include panel;
+
+width:
+420px;
+
+padding:
+48px;
+
+}
+
+.auth-title {
+
+font-size:
+42px;
+
+font-weight:
+800;
+
+margin-bottom:
+28px;
+
+}
+
+.input {
+
+width:
+100%;
+
+padding:
+14px 16px;
+
+margin-bottom:
+16px;
+
+border:
+1px solid $border;
+
+border-radius:
+12px;
+
+background:
+transparent;
+
+color:
+$text-main;
+
+}
+
+.input:focus {
+
+outline:
+none;
+
+border-color:
+$accent-red;
+
+}
+
+/* USERS */
+
+.users-grid {
+
+display:
+grid;
+
+grid-template-columns:
+repeat(2, 1fr);
+
+gap:
+32px;
+
+padding:
+80px 0;
+
+}
+
+.user-card {
+
+@include panel;
+
+padding:
+32px;
+
+display:
+flex;
+
+align-items:
+center;
+
+gap:
+20px;
+
+}
+
+.user-avatar {
+
+width:
+64px;
+
+height:
+64px;
+
+border-radius:
+50%;
+
+object-fit:
+cover;
+
+}
+
+.badge {
+
+padding:
+6px 12px;
+
+border-radius:
+999px;
+
+font-size:
+12px;
+
+border:
+1px solid $border;
+
+}
+
+.badge-admin {
+
+color:
+$accent-red;
+
+border-color:
+$accent-red;
+
+}
+
+/* MODAL (no JS trick) */
+
+.modal {
+
+position:
+fixed;
+
+top:
+0;
+
+left:
+0;
+
+width:
+100%;
+
+height:
+100%;
+
+display:
+none;
+
+align-items:
+center;
+
+justify-content:
+center;
+
+background:
+rgba(0,0,0,.6);
+
+}
+
+.modal:target {
+
+display:
+flex;
+
+}
+
+.modal-content {
+
+@include panel;
+
+width:
+480px;
+
+padding:
+40px;
+
+}
+
+// ==========================================
+// LEADERBOARD TELEMETRY TABLE
+// ==========================================
+.grid-telemetry {
+    display: grid;
+    grid-template-columns: 0.4fr 1.5fr 1.5fr repeat(3, 1fr) 0.8fr 0.8fr 1fr 1.2fr;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.leaderboard-header.grid-telemetry {
+    font-family: monospace;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: rgba($text-muted, 0.6);
+    padding: 12px 24px;
+    border-bottom: 2px solid $border;
+}
+
+.result-row.grid-telemetry {
+    padding: 16px 24px;
+    border-bottom: 1px solid rgba($border, 0.3);
+    font-family: monospace;
+    font-size: 14px;
+
+    &:hover {
+        background: rgba($border, 0.1);
+    }
+}
+
+// Кастомні гоночні теги
+.car-class-tag {
+    font-size: 10px;
+    background: rgba($text-muted, 0.2);
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 6px;
+}
+
+.badge-cut {
+    color: #ff2a4b; // Можеш винести цей колір у _variables.scss, якщо хочеш
+    font-weight: bold;
+    font-size: 11px;
+    margin-left: 4px;
+}
+
+.sector-time, .assists-info, .tyre-info, .weather-info {
+    color: rgba($text-main, 0.8);
+}

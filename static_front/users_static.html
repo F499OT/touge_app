@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users - BeamNG Touge</title>
+    <link rel="stylesheet" href="css_static/main.css">
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.8);
+            align-items: center; justify-content: center;
+            z-index: 1000;
+        }
+        .modal:target { display: flex; }
+        .close-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            cursor: default;
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-container">
+        <a class="logo" href="index_static.html">touge//</a>
+        <nav class="main-nav">
+            <a class="nav-link" href="tracks_static.html">tracks</a>
+            <a class="nav-link active" href="users_static.html">users</a>
+            <a class="nav-link" href="login_static.html">login</a>
+        </nav>
+    </div>
+</header>
+
+<main class="page-container">
+    <h1 class="section-title">users</h1>
+    <a class="button-primary" href="#create-user">+ create user</a>
+
+    <div class="users-grid" id="users-container">
+        <div class="user-card">
+            <img class="user-avatar" src="/assets/users/default.jpg" alt="admin avatar">
+            <div>
+                artem_kornilov
+                <div class="badge badge-admin">admin</div>
+                <div style="margin-top: 10px; display: flex; gap: 5px;">
+                    <a href="#view-user-1" class="track-tag" style="text-decoration: none;">view</a>
+                    <a href="#edit-user-1" class="track-tag" style="text-decoration: none; background: #e0a800;">edit</a>
+                    <a href="#delete-user-1" class="track-tag" style="text-decoration: none; background: #ff2a4b;">delete</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="user-card">
+            <img class="user-avatar" src="/assets/users/default.jpg" alt="user avatar">
+            <div>
+                guest_pilot
+                <div class="badge">user</div>
+                <div style="margin-top: 10px; display: flex; gap: 5px;">
+                    <a href="#view-user-2" class="track-tag" style="text-decoration: none;">view</a>
+                    <a href="#edit-user-2" class="track-tag" style="text-decoration: none; background: #e0a800;">edit</a>
+                    <a href="#delete-user-2" class="track-tag" style="text-decoration: none; background: #ff2a4b;">delete</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div id="create-user" class="modal">
+    <a href="#" class="close-overlay"></a>
+    <div class="modal-content" style="position: relative; z-index: 10; background: #111; padding: 30px; border-radius: 8px; border: 1px solid #333;">
+        <h2>create user</h2>
+        <form id="create-user-form" action="users_static.html">
+            <input class="input" type="text" id="reg-username" placeholder="username" required>
+            <input class="input" type="text" id="reg-nickname" placeholder="beamng nickname" required>
+            <input class="input" type="password" id="reg-password" placeholder="password" required minlength="6">
+            <input class="input" type="password" id="reg-password-confirm" placeholder="confirm password" required minlength="6">
+
+            <div style="margin-top: 15px; margin-bottom: 15px;">
+                <label style="font-size: 14px; color: #aaa; display:block; margin-bottom: 5px;">system role:</label>
+                <select class="input" id="reg-role" style="background: #222; color:#fff; border: 1px solid #444; width: 100%; padding: 10px;">
+                    <option value="user">regular user</option>
+                    <option value="admin">administrator</option>
+                </select>
+            </div>
+
+            <div style="display: flex; gap: 10px; margin-top: 20px;">
+                <button type="submit" class="button-primary" style="flex: 1;">ok</button>
+                <a href="#" class="button-primary" style="background: transparent; border: 1px solid #444; flex: 1; text-align: center; text-decoration: none; line-height: 40px; padding: 0;">cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="view-user-1" class="modal">
+    <a href="#" class="close-overlay"></a>
+    <div class="modal-content" style="position: relative; z-index: 10; background: #111; padding: 30px; border-radius: 8px; width: 300px; border: 1px solid #333;">
+        <h2>user profile</h2>
+        <p><strong>username:</strong> artem_kornilov</p>
+        <p><strong>nickname:</strong> artem_shI21</p>
+        <p><strong>role:</strong> administrator</p>
+        <p><strong>status:</strong> verified account</p>
+        <a href="#" class="button-primary" style="width:100%; text-align:center; display:block; margin-top:20px; text-decoration:none;">close</a>
+    </div>
+</div>
+
+<div id="edit-user-1" class="modal">
+    <a href="#" class="close-overlay"></a>
+    <div class="modal-content" style="position: relative; z-index: 10; background: #111; padding: 30px; border-radius: 8px; border: 1px solid #333;">
+        <h2>edit user</h2>
+        <form action="users_static.html">
+            <input class="input" type="text" value="artem_kornilov" placeholder="username" required>
+            <input class="input" type="text" value="artem_shI21" placeholder="beamng nickname" required>
+            <button type="submit" class="button-primary" style="width: 100%; margin-top: 15px;">save changes</button>
+        </form>
+    </div>
+</div>
+
+<div id="delete-user-1" class="modal">
+    <a href="#" class="close-overlay"></a>
+    <div class="modal-content" style="position: relative; z-index: 10; background: #111; padding: 30px; border-radius: 8px; width: 300px; text-align:center; border: 1px solid #333;">
+        <h2>delete profile?</h2>
+        <p class="text-muted">are you sure you want to completely erase this driver from the network telemetry?</p>
+        <div style="display:flex; gap:10px; margin-top:20px;">
+            <a href="users_static.html" class="button-primary" style="background:#ff2a4b; flex:1; text-decoration:none; line-height:40px; padding:0;">delete</a>
+            <a href="#" class="button-primary" style="background:transparent; border:1px solid #444; flex:1; text-decoration:none; line-height:40px; padding:0;">cancel</a>
+        </div>
+    </div>
+</div>
+
+
+<div id="view-user-2" class="modal">
+    <a href="#" class="close-overlay"></a>
+    <div class="modal-content" style="position: relative; z-index: 10; background: #111; padding: 30px; border-radius: 8px; width: 300px; border: 1px solid #333;">
+        <h2>user profile</h2>
+        <p><strong>username:</strong> guest_pilot</p>
+        <p><strong>nickname:</strong> guest_touge</p>
+        <p><strong>role:</strong> regular user</p>
+        <p><strong>status:</strong> active driver</p>
+        <a href="#" class="button-primary" style="width:100%; text-align:center; display:block; margin-top:20px; text-decoration:none;">close</a>
+    </div>
+</div>
+
+<div id="edit-user-2" class="modal">
+    <a href="#" class="close-overlay"></a>
+    <div class="modal-content" style="position: relative; z-index: 10; background: #111; padding: 30px; border-radius: 8px; border: 1px solid #333;">
+        <h2>edit user</h2>
+        <form action="users_static.html">
+            <input class="input" type="text" value="guest_pilot" placeholder="username" required>
+            <input class="input" type="text" value="guest_touge" placeholder="beamng nickname" required>
+            <button type="submit" class="button-primary" style="width: 100%; margin-top: 15px;">save changes</button>
+        </form>
+    </div>
+</div>
+
+<div id="delete-user-2" class="modal">
+    <a href="#" class="close-overlay"></a>
+    <div class="modal-content" style="position: relative; z-index: 10; background: #111; padding: 30px; border-radius: 8px; width: 300px; text-align:center; border: 1px solid #333;">
+        <h2>delete profile?</h2>
+        <p class="text-muted">are you sure you want to completely erase this driver from the network telemetry?</p>
+        <div style="display:flex; gap:10px; margin-top:20px;">
+            <a href="users_static.html" class="button-primary" style="background:#ff2a4b; flex:1; text-decoration:none; line-height:40px; padding:0;">delete</a>
+            <a href="#" class="button-primary" style="background:transparent; border:1px solid #444; flex:1; text-decoration:none; line-height:40px; padding:0;">cancel</a>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>&copy; 2026 beamng touge leaderboards</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,99 +1,72 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Users</title>
-
-<link rel="stylesheet" href="css/main.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users - BeamNG Touge</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        /* Додатковий стиль, щоб модалка красиво закривалася при кліку поза нею */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.8);
+            align-items: center; justify-content: center;
+            z-index: 1000;
+        }
+        .modal:target { display: flex; }
+        .close-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            cursor: default;
+        }
+    </style>
 </head>
-
 <body>
 
 <header class="site-header">
-
-<div class="header-container">
-
-<a class="logo" href="index.html">touge//</a>
-
-<nav class="main-nav">
-
-<a class="nav-link" href="tracks.html">tracks</a>
-
-<a class="nav-link" href="leaderboard.html">leaderboard</a>
-
-<a class="nav-link" href="users.html">users</a>
-
-</nav>
-
-</div>
-
+    <div class="header-container">
+        <a class="logo" href="index.html">touge//</a>
+        <nav class="main-nav">
+            <a class="nav-link" href="tracks.html">tracks</a>
+            <a class="nav-link" href="users.html">users</a>
+            <a class="nav-link active" href="users.html">users</a>
+        </nav>
+    </div>
 </header>
 
 <main class="page-container">
+    <h1 class="section-title">users</h1>
+    <a class="button-primary" href="#create-user">+ create user</a>
 
-<h1 class="section-title">users</h1>
-
-<a class="button-primary" href="#create-user">+ create user</a>
-
-<div class="users-grid">
-
-<div class="user-card">
-
-<img class="user-avatar" src="/assets/users/user1.jpg" alt="user">
-
-<div>
-
-maul
-
-<div class="badge badge-admin">admin</div>
-
-</div>
-
-</div>
-
-<div class="user-card">
-
-<img class="user-avatar" src="/assets/users/user2.jpg" alt="user">
-
-<div>
-
-kenji
-
-<div class="badge">user</div>
-
-</div>
-
-</div>
-
-</div>
-
+    <div class="users-grid" id="users-container">
+        <div class="loader" style="grid-column: 1 / -1;">loading drivers database...</div>
+    </div>
 </main>
 
-<!-- MODAL -->
-
 <div id="create-user" class="modal">
+    <a href="#" class="close-overlay"></a> <div class="modal-content" style="position: relative; z-index: 10;">
+        <h2>create user</h2>
 
-<div class="modal-content">
+        <div id="modal-error" class="error-notification" style="display: none; margin-bottom: 15px;"></div>
 
-<h2>create user</h2>
+        <form id="create-user-form">
+            <input class="input" type="text" id="reg-username" placeholder="username" required>
+            <input class="input" type="text" id="reg-nickname" placeholder="beamng nickname" required>
 
-<input class="input" placeholder="username">
+            <input class="input" type="password" id="reg-password" placeholder="password" required minlength="6">
+            <input class="input" type="password" id="reg-password-confirm" placeholder="confirm password" required minlength="6">
 
-<input class="input" placeholder="role">
-
-<a class="button-primary" href="#">save</a>
-
+            <div style="display: flex; gap: 10px; margin-top: 20px;">
+                <button type="submit" class="button-primary" id="save-user-btn" style="flex: 1;">save</button>
+                <a href="#" class="button-primary" style="background: transparent; border: 1px solid var(--border); flex: 1; text-align: center;">cancel</a>
+            </div>
+        </form>
+    </div>
 </div>
 
-</div>
+<script src="js/users.js"></script>
 
 </body>
-
 </html>

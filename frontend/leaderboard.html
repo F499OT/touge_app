@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leaderboard - BeamNG Touge</title>
+    <title>Leaderboard - Telemetry</title>
     <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
@@ -21,65 +21,43 @@
 
 <main class="page-container">
     <section class="leaderboard">
-        <h1 class="section-title">leaderboard</h1>
+        <h1 class="section-title" id="leaderboard-title">leaderboard // loading...</h1>
 
         <div class="filters">
-            <button class="filter-button active">all</button>
-            <button class="filter-button">dh</button>
-            <button class="filter-button">uh</button>
+            <button class="filter-button active" data-modded="all">all cars</button>
+            <button class="filter-button" data-modded="false">vanilla</button>
+            <button class="filter-button" data-modded="true">modded</button>
+            <button class="filter-button" data-clean="true" style="margin-left: 20px;">clean run</button>
         </div>
 
-        <div class="leaderboard-panel">
-            <div class="leaderboard-header">
+        <div class="leaderboard-panel" id="telemetry-table">
+            <div class="leaderboard-header grid-telemetry">
                 <div>pos</div>
                 <div>driver</div>
+                <div>car</div>
                 <div>s1</div>
                 <div>s2</div>
+                <div>s3</div>
+                <div>weather</div>
+                <div>tyres</div>
+                <div>assists</div>
                 <div>time</div>
             </div>
 
-            <div class="result-row result-first">
-                <div class="position">01</div>
-                <div class="driver">
-                    <img class="driver-avatar" src="/assets/users/user1.jpg" alt="Profile avatar of driver maul">
-                    maul
-                </div>
-                <div>01:13</div>
-                <div>02:44</div>
-                <div class="final-time">04:16.88</div>
+            <div id="leaderboard-rows">
+                <div class="loader">fetching simulation telemetry...</div>
             </div>
-
-            <div class="result-row">
-                <div class="position">02</div>
-                <div class="driver">
-                    <img class="driver-avatar" src="/assets/users/user2.jpg" alt="Profile avatar of driver kenji">
-                    kenji
-                </div>
-                <div>01:15</div>
-                <div>02:48</div>
-                <div class="final-time">04:21.03</div>
-            </div>
-
-                        <div class="result-row">
-                <div class="position">03</div>
-                <div class="driver">
-                    <img class="driver-avatar" src="/assets/users/user3.jpg" alt="Profile avatar of driver ря">
-                    kenji
-                </div>
-                <div>01:13</div>
-                <div>02:51</div>
-                <div class="final-time">04:24.03</div>
-            </div>
-
         </div>
     </section>
 </main>
 
 <footer class="site-footer">
     <div class="footer-content">
-        <p>&copy; 2026 BeamNG Touge Leaderboards</p>
+        <div>beamng touge</div>
+        <div>2026</div>
     </div>
 </footer>
 
+<script src="js/leaderboard.js"></script>
 </body>
 </html>

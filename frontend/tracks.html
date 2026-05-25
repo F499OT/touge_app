@@ -23,54 +23,8 @@
     <section>
         <h1 class="section-title">mountain passes</h1>
 
-        <div class="track-list">
-            <a href="leaderboard.html" class="track-card-link">
-                <article class="track-card">
-                    <img class="track-preview" src="/assets/tracks/akina.jpg" alt="Akina mountain pass downhill layout in BeamNG">
-                    <div class="track-body">
-                        <h2 class="track-name">akina</h2>
-                        <div class="track-mode">
-                            <div class="track-tag">dh</div>
-                            <div class="track-tag">uh</div>
-                        </div>
-                        <div class="track-stats">
-                            <div class="track-stat">length<br>5.7 km</div>
-                            <div class="track-stat">record<br>04:16</div>
-                        </div>
-                    </div>
-                </article>
-            </a>
-
-            <a href="leaderboard.html" class="track-card-link">
-                <article class="track-card">
-                    <img class="track-preview" src="/assets/tracks/usui.jpg" alt="Usui pass C-121 corner layout in BeamNG">
-                    <div class="track-body">
-                        <h2 class="track-name">usui</h2>
-                        <div class="track-mode">
-                            <div class="track-tag">dh</div>
-                        </div>
-                        <div class="track-stats">
-                            <div class="track-stat">length<br>4.2 km</div>
-                            <div class="track-stat">record<br>03:22</div>
-                        </div>
-                    </div>
-                </article>
-            </a>
-                        <a href="leaderboard.html" class="track-card-link">
-                <article class="track-card">
-                    <img class="track-preview" src="/assets/tracks/hakone.jpg" alt="Usui pass C-121 corner layout in BeamNG">
-                    <div class="track-body">
-                        <h2 class="track-name">usui</h2>
-                        <div class="track-mode">
-                            <div class="track-tag">dh</div>
-                        </div>
-                        <div class="track-stats">
-                            <div class="track-stat">length<br>5.2 km</div>
-                            <div class="track-stat">record<br>04:22</div>
-                        </div>
-                    </div>
-                </article>
-            </a>
+        <div class="track-list" id="tracks-container">
+            <div class="loader" style="grid-column: 1 / -1;">loading tracks from server...</div>
         </div>
     </section>
 </main>
@@ -80,6 +34,8 @@
         <p>&copy; 2026 BeamNG Touge Leaderboards</p>
     </div>
 </footer>
+
+<script src="js/tracks.js"></script>
 
 </body>
 </html>

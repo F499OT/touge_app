@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - Telemetry</title>
+    <link rel="stylesheet" href="css_static/main.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-container">
+        <a class="logo" href="index_static.html">touge//</a>
+        <nav class="main-nav">
+            <a class="nav-link active" href="tracks_static.html">tracks</a>
+            <a class="nav-link" href="users_static.html">users</a>
+            <a class="nav-link" href="login_static.html">login</a>
+        </nav>
+    </div>
+</header>
+
+<main class="page-container">
+    <section class="leaderboard">
+        <h1 class="section-title" id="leaderboard-title">leaderboard // akina mountain pass</h1>
+
+        <div class="filters">
+            <button class="filter-button active">all cars</button>
+            <button class="filter-button">vanilla</button>
+            <button class="filter-button">modded</button>
+            <button class="filter-button" style="margin-left: 20px;">clean run</button>
+        </div>
+
+        <div class="leaderboard-panel" id="telemetry-table">
+            <div class="leaderboard-header grid-telemetry">
+                <div>pos</div>
+                <div>driver</div>
+                <div>car</div>
+                <div>s1</div>
+                <div>s2</div>
+                <div>s3</div>
+                <div>weather</div>
+                <div>tyres</div>
+                <div>assists</div>
+                <div>time</div>
+            </div>
+
+            <div id="leaderboard-rows">
+                <div class="result-row result-first grid-telemetry">
+                    <div class="position">01</div>
+                    <div class="driver">artem_kornilov <span class="badge-cut">[cut]</span></div>
+                    <div class="car-info">ibishu covet <span class="car-class-tag">hatch</span></div>
+                    <div class="sector-time">01:02.340</div>
+                    <div class="sector-time">00:58.120</div>
+                    <div class="sector-time">01:12.400</div>
+                    <div class="weather-info">clear</div>
+                    <div class="tyre-info">sport</div>
+                    <div class="assists-info">abs</div>
+                    <div class="final-time">03:12.860</div>
+                </div>
+
+                <div class="result-row grid-telemetry">
+                    <div class="position">02</div>
+                    <div class="driver">ghost_driver</div>
+                    <div class="car-info">hirochi sunburst <span class="car-class-tag">awd</span></div>
+                    <div class="sector-time">01:04.110</div>
+                    <div class="sector-time">00:59.850</div>
+                    <div class="sector-time">01:14.200</div>
+                    <div class="weather-info">rain</div>
+                    <div class="tyre-info">race</div>
+                    <div class="assists-info">none</div>
+                    <div class="final-time">03:18.160</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div>beamng touge</div>
+        <div>2026</div>
+    </div>
+</footer>
+
+</body>
+</html>
