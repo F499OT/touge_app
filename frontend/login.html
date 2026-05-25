@@ -12,25 +12,27 @@
     <div class="auth-box">
         <h1 class="auth-title">login</h1>
 
-        <div class="error-notification">
+        <div class="error-notification" id="main-error" style="display: none; margin-bottom: 15px;">
             Invalid driver credentials or unverified account.
         </div>
 
-        <form>
+        <form id="login-form" autocomplete="off">
             <div class="input-group">
-                <input class="input" type="text" placeholder="username" required>
-                <span class="validation-error">Username is required to access telemetry</span>
+                <input class="input" type="text" id="login-username" placeholder="username">
+                <span class="validation-error" id="error-username" style="display: none; color: #ff2a4b; font-size: 12px; margin-top: 5px;">Username is required to access telemetry</span>
             </div>
 
             <div class="input-group">
-                <input class="input" type="password" placeholder="password" required>
-                <span class="validation-error">Password must be at least 6 characters long</span>
+                <input class="input" type="password" id="login-password" placeholder="password">
+                <span class="validation-error" id="error-password" style="display: none; color: #ff2a4b; font-size: 12px; margin-top: 5px;">Password must be at least 6 characters long</span>
             </div>
 
-            <a class="button-primary" href="users.html">sign in</a>
+            <button type="submit" class="button-primary" style="width: 100%; margin-top: 10px; cursor: pointer;">sign in</button>
         </form>
     </div>
 </main>
+
+<script src="js/login.js"></script>
 
 </body>
 </html>

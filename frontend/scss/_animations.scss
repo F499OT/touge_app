@@ -29,3 +29,22 @@ animation:
 floating 5s infinite;
 
 }
+
+// ==========================================
+// LOADING SPINNERS & ANIMATIONS
+// ==========================================
+.loader {
+    padding: 40px;
+    text-align: center;
+    font-family: monospace;
+    color: $text-muted;
+    text-transform: lowercase;
+    letter-spacing: 2px;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 0.3; }
+    50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}

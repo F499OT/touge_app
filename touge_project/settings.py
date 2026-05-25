@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'touge_app',
     'rest_framework',
+    'corsheaders',
 ]
 
 MIDDLEWARE = [
@@ -57,7 +58,7 @@ ROOT_URLCONF = 'touge_project.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR / 'frontend' / 'templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -131,5 +132,13 @@ AUTH_USER_MODEL = 'touge_app.Driver'
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
     "http://localhost:8000",
+    "http://localhost:63342",
     "http://127.0.0.1:3000",
+]
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+
+STATICFILES_DIRS = [
+    BASE_DIR / 'frontend' / 'static',
 ]

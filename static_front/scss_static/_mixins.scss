@@ -1,0 +1,67 @@
+@mixin container {
+
+width: 100%;
+
+max-width: $container;
+
+margin: 0 auto;
+
+padding:
+0 40px;
+
+}
+
+@mixin panel {
+
+background:
+$background-secondary;
+
+border:
+1px solid $border;
+
+border-radius:
+$radius-large;
+
+box-shadow:
+$shadow;
+
+}
+
+@mixin hover-lift {
+
+transition:
+$transition;
+
+&:hover {
+
+transform:
+translateY(-3px);
+
+}
+
+}
+
+@mixin button {
+
+display: inline-flex;
+
+align-items: center;
+
+justify-content: center;
+
+padding:
+16px 28px;
+
+border-radius:
+999px;
+
+cursor:
+pointer;
+
+text-decoration:
+none;
+
+transition:
+$transition;
+
+}

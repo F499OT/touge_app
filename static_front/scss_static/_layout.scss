@@ -1,0 +1,94 @@
+.site-header {
+
+position:
+sticky;
+
+top: 0;
+
+backdrop-filter:
+blur(20px);
+
+z-index:
+50;
+
+}
+
+.header-container {
+
+@include container;
+
+display:
+flex;
+
+justify-content:
+space-between;
+
+align-items:
+center;
+
+height:
+90px;
+
+}
+
+.logo {
+
+font-size:
+28px;
+
+font-weight:
+800;
+
+color:
+$accent-red;
+
+}
+
+.main-nav {
+
+display:
+flex;
+
+gap:
+32px;
+
+}
+
+.nav-link {
+
+position:
+relative;
+
+transition:
+$transition;
+
+}
+
+.nav-link:hover {
+
+color:
+$accent-red;
+
+}
+
+.site-footer {
+
+padding:
+60px 0;
+
+border-top:
+1px solid $border;
+
+}
+
+.footer-content {
+
+@include container;
+
+display:
+flex;
+
+justify-content:
+space-between;
+
+}

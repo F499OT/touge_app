@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - BeamNG Touge</title>
+    <link rel="stylesheet" href="css_static/main.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-container">
+        <a class="logo" href="index_static.html">touge//</a>
+        <nav class="main-nav">
+            <a class="nav-link" href="tracks_static.html">tracks</a>
+            <a class="nav-link" href="users_static.html">users</a>
+            <a class="nav-link active" href="login_static.html">login</a>
+        </nav>
+    </div>
+</header>
+
+<main class="auth">
+    <div class="auth-box">
+        <h1 class="auth-title">login</h1>
+
+        <div class="error-notification" id="main-error">
+            invalid driver credentials or unverified account.
+        </div>
+
+        <form id="login-form" autocomplete="off" action="tracks_static.html">
+            <div class="input-group">
+                <input class="input" type="text" id="login-username" placeholder="username" value="wrong_admin">
+                <span class="validation-error" id="error-username">username is required to access telemetry</span>
+            </div>
+
+            <div class="input-group">
+                <input class="input" type="password" id="login-password" placeholder="password" value="123">
+                <span class="validation-error" id="error-password">password must be at least 6 characters long</span>
+            </div>
+
+            <button type="submit" class="button-primary">sign in</button>
+        </form>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>&copy; 2026 beamng touge leaderboards</p>
+    </div>
+</footer>
+
+</body>
+</html>
