@@ -4,7 +4,7 @@ from .models import Driver, Track, StockCar, ModifiedCar, TimeRecord, SectorTime
 class DriverSerializer(serializers.ModelSerializer):
     class Meta:
         model = Driver
-        fields = ['id', 'username', 'beamng_nickname']
+        fields = ['id', 'username', 'beamng_nickname', 'password', 'is_staff']
 
 
 class TrackSerializer(serializers.ModelSerializer):

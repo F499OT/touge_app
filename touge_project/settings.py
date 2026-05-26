@@ -11,6 +11,7 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 
 from pathlib import Path
+import os
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -69,6 +70,7 @@ TEMPLATES = [
         },
     },
 ]
+
 
 WSGI_APPLICATION = 'touge_project.wsgi.application'
 
@@ -130,6 +132,8 @@ STATIC_URL = 'static/'
 AUTH_USER_MODEL = 'touge_app.Driver'
 
 CORS_ALLOWED_ORIGINS = [
+    "http://127.0.0.1:5173",
+    "http://localhost:5173",
     "http://localhost:3000",
     "http://localhost:8000",
     "http://localhost:63342",
